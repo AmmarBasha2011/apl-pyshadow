@@ -1,0 +1,20 @@
+{
+  "name": "pyshadow",
+  "package": "pyshadow",
+  "version": "1.0.0",
+  "title": "مكتبة pyshadow للغة APL",
+  "description": "مكتبة pyshadow للغة APL. كلمات عربية للغة APL تلف حزمة pyshadow.",
+  "entry": "pyshadow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyshadow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyshadow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyshadow"
+}
